@@ -20,6 +20,7 @@
     <InstallerProjectReference Include="installers/dotnet-runtime-deps/dotnet-runtime-deps-oraclelinux.8.proj" />
     <InstallerProjectReference Include="installers/dotnet-runtime-deps/dotnet-runtime-deps-rhel.8.proj" />
     <InstallerProjectReference Include="installers/dotnet-runtime-deps/dotnet-runtime-deps-sles.12.proj" />
+    <InstallerProjectReference Include="installers/netstandard2.1.proj" />
   </ItemGroup>
 
   <Target Name="BuildInstallerProjects" BeforeTargets="Build">
